@@ -1,0 +1,370 @@
+/* 🌸 Soft Pastel IT Girl Theme */
+/* Colors */
+:root {
+   --pink: #ff9ecb;
+   --purple: #c084fc;
+   --lavender: #e9d5ff;
+   --peach: #ffd6c9;
+   --white: #ffffff;
+   --text: #4a4a4a;
+}
+
+/* Reset */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+/* Background */
+body {
+   background: linear-gradient(135deg, #f3e8ff, #ffd6c9);
+   color: var(--text);
+   overflow-x: hidden;
+}
+
+/* 🌸 Signature Intro Screen */
+.intro-screen {
+   position: fixed;
+   inset: 0;
+   background: linear-gradient(135deg, #f3e8ff, #ffd6c9);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   z-index: 9999;
+   animation: fadeOut 2.2s ease forwards;
+}
+
+.signature {
+   font-size: 48px;
+   font-weight: 700;
+   color: var(--pink);
+   opacity: 0;
+   animation: fadeIn 1.2s ease forwards;
+}
+
+@keyframes fadeIn {
+   to {
+      opacity: 1;
+   }
+}
+
+@keyframes fadeOut {
+   0% {
+      opacity: 1;
+   }
+
+   70% {
+      opacity: 1;
+   }
+
+   100% {
+      opacity: 0;
+      visibility: hidden;
+   }
+}
+
+/* 🌸 Custom Cursor */
+body {
+   cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur116.cur'), auto;
+}
+
+a:hover,
+button:hover {
+   cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur113.cur'), auto;
+}
+
+/* 🌸 Navbar */
+nav {
+   background: rgba(255, 255, 255, 0.6);
+   backdrop-filter: blur(12px);
+   padding: 15px 0;
+   position: sticky;
+   top: 0;
+   z-index: 10;
+}
+
+.nav-container {
+   max-width: 1100px;
+   margin: auto;
+   display: flex;
+   justify-content: space-between;
+   padding: 0 20px;
+}
+
+.logo {
+   font-size: 22px;
+   font-weight: 700;
+   color: var(--purple);
+}
+
+.logo span {
+   color: var(--pink);
+}
+
+.nav-links a {
+   margin-left: 20px;
+   text-decoration: none;
+   color: var(--text);
+   font-weight: 500;
+}
+
+.nav-links a:hover {
+   color: var(--pink);
+}
+
+/* 🌸 Hero Section */
+.hero {
+   max-width: 1100px;
+   margin: auto;
+   padding: 80px 20px;
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 40px;
+   animation: fadeIn 2s ease;
+}
+
+.gradient-text {
+   font-size: 40px;
+   background: linear-gradient(90deg, var(--pink), var(--purple));
+   -webkit-background-clip: text;
+   color: transparent;
+}
+
+.gradient-text span {
+   color: var(--pink);
+}
+
+.subtitle {
+   font-size: 18px;
+   margin-top: 10px;
+   color: #6b6b6b;
+}
+
+.desc {
+   margin-top: 15px;
+   line-height: 1.6;
+}
+
+/* Buttons */
+.hero-buttons {
+   margin-top: 25px;
+   display: flex;
+   gap: 15px;
+}
+
+.btn-primary {
+   background: linear-gradient(135deg, var(--pink), var(--purple));
+   padding: 12px 20px;
+   border-radius: 30px;
+   color: white;
+   text-decoration: none;
+   font-weight: 600;
+   transition: 0.3s;
+}
+
+.btn-primary:hover {
+   transform: scale(1.05);
+}
+
+.btn-outline {
+   padding: 12px 20px;
+   border-radius: 30px;
+   border: 2px solid var(--pink);
+   color: var(--pink);
+   text-decoration: none;
+   font-weight: 600;
+   transition: 0.3s;
+}
+
+.btn-outline:hover {
+   background: var(--pink);
+   color: white;
+}
+
+/* 🌸 Profile Card */
+.pfp-card {
+   background: var(--white);
+   padding: 40px;
+   border-radius: 20px;
+   position: relative;
+   box-shadow: 0 10px 30px rgba(255, 150, 200, 0.3);
+}
+
+.circle-glow,
+.circle-glow2 {
+   position: absolute;
+   width: 120px;
+   height: 120px;
+   background: var(--pink);
+   border-radius: 50%;
+   filter: blur(60px);
+}
+
+.circle-glow {
+   top: -20px;
+   right: -20px;
+}
+
+.circle-glow2 {
+   bottom: -20px;
+   left: -20px;
+}
+
+.pfp-text {
+   text-align: center;
+   font-weight: 600;
+   color: var(--purple);
+}
+
+/* 🌸 Section Titles */
+.section-title {
+   text-align: center;
+   font-size: 28px;
+   color: var(--purple);
+}
+
+.section-sub {
+   text-align: center;
+   margin-bottom: 30px;
+   color: #6b6b6b;
+}
+
+/* 🌸 Skills */
+
+.skills-container {
+   width: 100%;
+   max-width: 600px;
+   margin: auto;
+   margin-top: 20px;
+   margin-bottom: 100px;
+}
+
+.skill {
+   margin-bottom: 18px;
+}
+
+.skill span {
+   font-weight: 600;
+   color: #6a5acd;
+   font-size: 15px;
+}
+
+.bar {
+   width: 100%;
+   height: 14px;
+   background: #f3eaff;
+   border-radius: 10px;
+   margin-top: 6px;
+   overflow: hidden;
+   position: relative;
+}
+
+.fill {
+   height: 100%;
+   background: linear-gradient(90deg, #c7a4ff, #8f6bff);
+   border-radius: 10px;
+   position: relative;
+   transition: 0.4s ease;
+}
+
+.percent {
+   position: absolute;
+   right: 8px;
+   top: -2px;
+   font-size: 12px;
+   color: white;
+   font-weight: 600;
+}
+
+/* 🌸 Projects */
+
+.projects-grid {
+   max-width: 1000px;
+   margin: auto;
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+   gap: 25px;
+   margin-top: 60px;
+}
+
+.project-card {
+   background: var(--white);
+   padding: 20px;
+   border-radius: 18px;
+   box-shadow: 0 5px 25px rgba(200, 150, 255, 0.25);
+}
+
+.project-card h3 {
+   color: var(--pink);
+}
+
+.khesanki {
+   width: 180px;
+   height: auto;
+   display: block;
+   margin: 0 auto;
+   margin-top: 20px;
+   border-radius: 12px;
+}
+
+.khesanki img:hover {
+   transform: scale(1.05);
+}
+
+.khesanki img,
+.luminia img {
+   transition: 0.25s ease;
+}
+
+.luminia {
+   width: 300px;
+   height: auto;
+   display: block;
+   margin: 0 auto;
+   margin-top: 20px;
+   border-radius: 12px;
+   margin-bottom: 100px;
+}
+
+.luminia img:hover {
+   transform: scale(1.05);
+}
+
+
+/* 🌸 Education & Contact */
+.edu-card,
+.contact-card {
+   max-width: 600px;
+   margin: auto;
+   background: var(--white);
+   padding: 20px;
+   border-radius: 18px;
+   box-shadow: 0 5px 25px rgba(200, 150, 255, 0.25);
+   text-align: center;
+   margin-top: 10px;
+}
+
+.edu-card {
+   margin-bottom: 100px;
+
+}
+
+/* 🌸 Footer */
+footer {
+   text-align: center;
+   padding: 20px;
+   margin-top: 40px;
+   color: #6b6b6b;
+}
+
+/* 🌸 Sparkles / Hearts / Petals (empty containers) */
+#sparkles,
+#hearts,
+#petals {
+   position: fixed;
+   inset: 0;
+   pointer-events: none;
+   z-index: 2;
+}
